@@ -3,3 +3,6 @@ Well, it's absolutely awesome that this exists, and there's a huge quantity of i
 ## Other Topics
 
 * DRY e.g. https://hilaryparker.com/2013/04/03/personal-r-packages/
+* Patterns
+  * `expand.grid(...) %>% rowwise() %>% do(.,foo(...))
+    * It would take you years to find this pattern without a mentor.  It's something you're likely to have to do with every data set i.e. _As a psychologist, I want to pre-process the data collected for each participant._
