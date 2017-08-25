@@ -20,3 +20,14 @@ I'm compiling a table to compare meditation studies which use the ANT.  (As a ps
 I know a bit about this, having refactored code into a package.  I would be fairly confident explaining the 'whys' and 'hows' of this.
 
   * http://r-pkgs.had.co.nz/
+
+## Templates
+
+Following on from our conversation about "Table 1", what I think would be nice, would be an early session on R Markdown and experimental design.  Rmd is essential but easy and there's a lot of value in turning your proposed design into a template which
+
+  1. You can populate with simulation data
+  1. You *will* ultimately populate with real data
+
+You could do the same thing with `ggplot()` so that you have a record of your predictions in graphical form and can compare them with your final data.  This is a great way to get a heads up on all of the analyses you need to understand i.e. it creates a "view" into the *complete* syllabus which is going to be of particular interest to you when you're writing up your study.
+
+This goes beyond the Exeter MSc stats syllabus in that it shows you the **best** toolchain to practically do proper science i.e. it puts your hypotheses, research diary, protocol etc. in a single, open place (github). 
