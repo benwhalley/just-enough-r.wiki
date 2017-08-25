@@ -14,3 +14,9 @@ I'm compiling a table to compare meditation studies which use the ANT.  (As a ps
 
   * `expand.grid(...) %>% rowwise() %>% do(.,foo(...))`
     * It would take you years to find this pattern without a mentor.  It's something you're likely to have to do with every data set i.e. _As a psychologist, I want to pre-process the data collected for each participant._
+
+### Packages
+
+I know a bit about this, having refactored code into a package.  I would be fairly confident explaining the 'whys' and 'hows' of this.
+
+  * http://r-pkgs.had.co.nz/
