@@ -3,6 +3,14 @@ Well, it's absolutely awesome that this exists, and there's a huge quantity of i
 ## Other Topics
 
 * DRY e.g. https://hilaryparker.com/2013/04/03/personal-r-packages/
-* Patterns
+
+### Use Cases
+
+I think it's worth introducing the concept of a use case.  It's useful as a way to think about problem solving during analysis, and a way of teaching how you get from a problem statement to a *good* solution pattern.  I write this now, as I have a good example of a simple, practical problem I want to solve, and a total inability to match the best pattern in R (despite all of my other language experience, including SQL):
+
+I'm compiling a table to compare meditation studies which use the ANT.  (As a psychologist!) I want to know the mean length of time my meditation group spent meditating (over their 4 weeks of training).  I have the weekly totals for each participant in a data frame, however, it's repeated for each row since I `left_join`ed the df with corresponding ANT data.
+ 
+### Patterns
+
   * `expand.grid(...) %>% rowwise() %>% do(.,foo(...))`
     * It would take you years to find this pattern without a mentor.  It's something you're likely to have to do with every data set i.e. _As a psychologist, I want to pre-process the data collected for each participant._
